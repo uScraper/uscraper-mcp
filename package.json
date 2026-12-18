@@ -1,6 +1,6 @@
 {
   "name": "uscraper-mcp",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Local MCP server exposing uScraper extraction capabilities to AI agents",
   "type": "module",
   "main": "./dist/index.js",
@@ -40,6 +40,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/uscraper/uscraper-mcp.git"
+    "url": "git+https://github.com/uscraper/uscraper-mcp.git"
+  },
+  "homepage": "https://uscraper.com/",
+  "bugs": {
+    "url": "https://github.com/uscraper/uscraper-mcp/issues"
   }
 }
