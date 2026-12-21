@@ -1,6 +1,6 @@
 {
   "name": "uscraper-mcp",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Local MCP server exposing uScraper extraction capabilities to AI agents",
   "type": "module",
   "main": "./dist/index.js",
@@ -9,6 +9,7 @@
   },
   "scripts": {
     "build": "tsc",
+    "test": "npm run build && node test-boundaries.mjs",
     "start": "node dist/index.js"
   },
   "license": "MIT",
@@ -45,5 +46,6 @@
   "homepage": "https://uscraper.com/",
   "bugs": {
     "url": "https://github.com/uscraper/uscraper-mcp/issues"
-  }
+  },
+  "mcpName": "com.uscraper/mcp"
 }
