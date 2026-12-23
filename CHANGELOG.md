@@ -23,6 +23,10 @@
   synthesis surfacing, hostile-input rejection and credential isolation.
 - README installation/configuration reflects the published npm package and
   correct default API base URL.
+- Package metadata now uses the official brand identity — author/maintainer
+  `uScraper <support@uscraper.com>`, homepage `https://uscraper.com`, and
+  accurate discovery keywords. README onboarding links installation, API-key
+  creation in the developer portal, first extraction, and documentation.
 
 ### Compatibility
 

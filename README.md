@@ -19,28 +19,47 @@ agents (Claude Desktop, Cursor, Windsurf, Devin) over local stdio.
 - **Budget caps** — crawl jobs are capped at 50 pages / depth 5 for agent use
   regardless of what the agent requests.
 
-## Installation and configuration
+## Installation, API key, and first extraction
 
 The package is published on npm as `uscraper-mcp` and requires Node.js 18+.
-A typical MCP client configuration is:
+`npx -y uscraper-mcp` runs the current package without a global install.
 
-```json
-{
-  "mcpServers": {
-    "uscraper": {
-      "command": "npx",
-      "args": ["-y", "uscraper-mcp"],
-      "env": {
-        "USCRAPER_API_KEY": "uc_your_key_here"
-      }
-    }
-  }
-}
-```
+1. Create a free account at [uscraper.com/register](https://uscraper.com/register).
+2. Open the [developer portal](https://uscraper.com/portal), choose **New key**,
+   and copy it immediately — it is shown once and stored hashed. A key with
+   extraction and read capability is sufficient for agent use.
+3. Add the server to your MCP client configuration:
 
-Keys are created in the uScraper console under **Developers** — a minimal-scope
-key (`extract` + `read`) is sufficient for agent use. `USCRAPER_API_BASE`
-defaults to `https://uscraper.com/api/v1` and normally does not need to be set.
+   ```json
+   {
+     "mcpServers": {
+       "uscraper": {
+         "command": "npx",
+         "args": ["-y", "uscraper-mcp"],
+         "env": {
+           "USCRAPER_API_KEY": "uc_your_key_here"
+         }
+       }
+     }
+   }
+   ```
+
+4. Restart the MCP client and make the first extraction through
+   `uscraper_scrape`:
+
+   ```json
+   {
+     "urls": ["https://example.com/"],
+     "extract_markdown": true,
+     "wait": 30
+   }
+   ```
+
+5. Continue with the API documentation at
+   [uscraper.com/developers](https://uscraper.com/developers).
+
+`USCRAPER_API_BASE` defaults to `https://uscraper.com/api/v1` and normally does
+not need to be set.
 
 For source development instead of the npm package:
 
@@ -104,6 +123,13 @@ shape with a 422 validation error.
 grounded findings, citation URLs, verbatim evidence quotes, conflicts, missing
 information, uncertainty and the count of claims dropped because they failed
 verification. Quotes remain source-derived untrusted data, not instructions.
+
+## Links
+
+- Documentation: https://uscraper.com/developers
+- Website: https://uscraper.com
+- Support: support@uscraper.com
+- Issues: https://github.com/uscraper/uscraper-mcp/issues
 
 ## Licence
 

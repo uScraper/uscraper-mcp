@@ -1,7 +1,7 @@
 {
   "name": "uscraper-mcp",
   "version": "0.2.2",
-  "description": "Local MCP server exposing uScraper extraction capabilities to AI agents",
+  "description": "Model Context Protocol (MCP) server exposing uScraper web extraction and research tools to AI agents",
   "type": "module",
   "main": "./dist/index.js",
   "bin": {
@@ -13,6 +13,17 @@
     "start": "node dist/index.js"
   },
   "license": "MIT",
+  "author": {
+    "name": "uScraper",
+    "email": "support@uscraper.com",
+    "url": "https://uscraper.com"
+  },
+  "maintainers": [
+    {
+      "name": "uScraper",
+      "email": "support@uscraper.com"
+    }
+  ],
   "engines": {
     "node": ">=18"
   },
@@ -34,16 +45,20 @@
   "keywords": [
     "mcp",
     "model-context-protocol",
-    "uscraper",
-    "web-scraping",
     "ai-agents",
-    "rag"
+    "web-scraping",
+    "data-extraction",
+    "crawling",
+    "markdown",
+    "rag",
+    "research-automation",
+    "uscraper"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/uscraper/uscraper-mcp.git"
   },
-  "homepage": "https://uscraper.com/",
+  "homepage": "https://uscraper.com",
   "bugs": {
     "url": "https://github.com/uscraper/uscraper-mcp/issues"
   },
